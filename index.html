@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruites</title>
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+    <div id="fondo">
+        <div id="inicio">
+            <div id="login">
+                <p id="pform">Introduzca sus datos</p>
+                <form action="#">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" name="nombre" id="nombre">
+                    <label for="password">Contraseña</label>
+                    <input type="password" name="password" id="password">
+                    <!-- <button onclick="login()">Enviar</button> -->
+                    <input type="button" value="Enviar" onclick="return login()">
+                </form>
+                <p id="error"></p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="container">
+
+        <h1>Fruiteria online</h1>
+
+        <div id="presentacion">
+            <h2>Aplicación para comprar fruta</h2>
+            <p id="subtitulo">Elige la fruta que deseas haciendo clic sobre su imagen</p>
+        </div>
+
+        <div id="frutas">
+            <div class="imagenes" onclick="comprar('Kiwis', 3.50, 'kg' )">
+                <img class="imagen" src="img/kiwi.png" alt="Kiwi verde">
+                <p>Kiwi : 3.50 €/kg</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Limones', 2.85, 'kg' )">
+                <img class="imagen" src="img/limones.png" alt="Limones">
+                <p>Limones : 2.85 €/kg</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Manzanas', 1.85, 'kg' )">
+                <img class="imagen" src="img/manzana.png" alt="Manzanas">
+                <p>Manzanas : 1.85 €/kg</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Piña', 4.60, 'ud' )">
+                <img class="imagen" src="img/pina.png" alt="Piña">
+                <p>Piña : 4.60 €/ud</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Plátanos', 1.90, 'kg' )">
+                <img class="imagen" src="img/platanos.png" alt="Plátanos">
+                <p>Plátanos : 1.90 €/kg</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Pomelos', 2.40, 'kg' )">
+                <img class="imagen" src="img/pomelo.png" alt="Pomelo">
+                <p>Pomelos : 2.40 €/kg</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Sandía', 0.80, 'kg' )">
+                <img class="imagen" src="img/sandia.png" alt="Sandía">
+                <p>Sandía : 0.80 €/kg</p>
+            </div>
+            <div class="imagenes" onclick="comprar('Sandía', 0.80, 'kg' )">
+                <img class="imagen" src="img/pomes.png" alt="Sandía">
+                <p>Pomes : 0.80 €/kg</p>
+            </div>
+
+        </div>
+
+        <div id="recibo">
+            <h2 id="pendiente">Aún no ha realizado ninguna compra</h2>
+            <div id="carrito"></div>
+            <div id="totalCompra"></div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
